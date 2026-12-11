@@ -1,42 +1,334 @@
-<article>
-  <img
-    loading="lazy"
-    src="https://prod-apac-r2.popmart.com/uploads/UH6tOYjWwz3DBFwcJJcm4culUs9jk6ht/N4T3GB1fZnZiEsTY-1790675897-set_main_pic.png"
-    alt="Sirius Black daripada siri Hirono × Harry Potter">
-  <small>HIRONO · FIGURIN</small>
-  <h3>Hirono × Harry Potter</h3>
-  <p>Sirius Black ialah salah satu rekaan dalam koleksi dunia sihir ini.</p>
-  <strong>RM49.80</strong>
-  <a href="https://www.popmart.com/en-my/pop-now/box-set/hirono-harry-potter-series-figures/97f168fa-2b22-45ca-a110-00bf226c48e0">
-    Lihat di POP MART ↗
-  </a>
-</article>
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rak Kecil | Koleksi Blind Box</title>
 
-<article>
-  <img
-    loading="lazy"
-    src="https://prod-apac-r2.popmart.com/uploads/tt5q4yyCG1TDOs17XfEIHgzTrcDv0QRB/BEAMkR12PjKbst-x-1795764241-set_main_pic.png"
-    alt="Loket plush Pearl daripada siri Hirono Between Places">
-  <small>HIRONO · LOKET PLUSH</small>
-  <h3>Between Places</h3>
-  <p>Boneka Hirono untuk digantung pada beg. Gambar menunjukkan rekaan Pearl.</p>
-  <strong>RM70.80</strong>
-  <a href="https://www.popmart.com/en-my/pop-now/box-set/hirono-between-places-series-plush-doll-pendant/e98b0480-f435-4576-aadf-57dea69f6d95">
-    Lihat di POP MART ↗
-  </a>
-</article>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
-<article>
-  <img
-    loading="lazy"
-    src="https://prod-apac-r2.popmart.com/migration/asia/draw-spu-rules/images/e935562455566b9c-1721275549829_set_main_pic_.png"
-    alt="Figurin The Ghost daripada siri Hirono The Other One">
-  <small>HIRONO · FIGURIN</small>
-  <h3>The Other One</h3>
-  <p>Kenali sisi misteri Hirono melalui The Ghost, salah satu rekaan dalam siri ini.</p>
-  <strong>RM49.80</strong>
-  <a href="https://www.popmart.com/en-my/pop-now/box-set/hirono-the-other-one-series/3f815e26-8384-4367-ada7-46b08a5dbd56">
-    Lihat di POP MART ↗
-  </a>
-</article>
+    body {
+      margin: 0;
+      background: #faf5eb;
+      color: #352820;
+      font: 16px/1.6 system-ui, sans-serif;
+    }
+
+    header, main, footer {
+      width: min(1100px, 92%);
+      margin: auto;
+    }
+
+    header, footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 20px 0;
+    }
+
+    header b {
+      font: bold 26px Georgia, serif;
+    }
+
+    a {
+      color: #783f30;
+      text-underline-offset: 4px;
+    }
+
+    .hero, .cards {
+      display: grid;
+      gap: 22px;
+    }
+
+    .hero {
+      grid-template-columns: 1.1fr 1fr;
+      align-items: center;
+      overflow: hidden;
+      background: #e5c9b3;
+      border-radius: 24px;
+    }
+
+    .hero div {
+      padding: clamp(24px, 5vw, 64px);
+    }
+
+    .hero img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      max-height: 460px;
+      object-fit: contain;
+      background: white;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+      font-family: Georgia, serif;
+      line-height: 1.1;
+    }
+
+    h1 { font-size: clamp(44px, 6vw, 78px); }
+    h2 { font-size: clamp(32px, 4vw, 48px); }
+    h3 { font-size: 26px; }
+
+    small {
+      display: block;
+      margin-bottom: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 19px;
+      border-radius: 24px;
+      background: #51392f;
+      color: white;
+      text-decoration: none;
+    }
+
+    section {
+      margin-bottom: 56px;
+    }
+
+    .cards {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    article {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      padding: 18px;
+      border-radius: 18px;
+      background: white;
+    }
+
+    article img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: contain;
+      margin-bottom: 15px;
+    }
+
+    article strong {
+      margin-top: auto;
+      font-size: 22px;
+    }
+
+    .guide {
+      padding: 32px;
+      border-radius: 20px;
+      background: #e6eadb;
+    }
+
+    details {
+      padding: 16px 0;
+      border-bottom: 1px solid #cabdaf;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 650;
+    }
+
+    @media (max-width: 720px) {
+      .hero, .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .hero img, article img {
+        max-height: 300px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header id="atas">
+    <b>Rak Kecil.</b>
+    <a href="#koleksi">Lihat koleksi ↓</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <small>HIRONO · SHELTER SERIES</small>
+        <h1>Ruang kecil untuk Hirono.</h1>
+        <p>
+          Sediakan satu sudut di rak untuk figurin Hirono, atau pilih
+          teman berbulu untuk digantung pada beg.
+        </p>
+        <a class="btn" href="#koleksi">Terokai blind box</a>
+      </div>
+
+      <img
+        src="https://prod-eurasian-res.popmart.com/default/20240715_143337_386686_________1200x1200.jpg"
+        alt="Imej produk rasmi Hirono Shelter Series, pilihan satu kotak">
+    </section>
+
+    <section id="koleksi">
+      <h2>Pilih koleksi anda</h2>
+      <p>
+        Harga rujukan untuk satu kotak daripada katalog POP MART Malaysia.
+        Semak harga akhir dan ketersediaan di kedai rasmi.
+      </p>
+
+      <div class="cards">
+        <!-- Produk 1: Hirono Shelter Series -->
+        <article>
+          <img
+            src="https://prod-eurasian-res.popmart.com/default/20240715_143337_386686_________1200x1200.jpg"
+            alt="Hirono Shelter Series Figures">
+
+          <small>HIRONO · FIGURIN</small>
+          <h3>Shelter Series</h3>
+          <p>
+            Figurin setinggi kira-kira 6–10 cm. Saiznya sesuai untuk
+            sudut membaca, meja kerja atau rak pameran kecil.
+          </p>
+          <strong>RM49.80</strong>
+          <a href="https://www.popmart.com/en-my/products/hirono-shelter-series-figures/02fd12ec-3f3d-4c9e-b87c-72eb2651175f">
+            Lihat di POP MART ↗
+          </a>
+        </article>
+
+        <!-- Produk 2: Twinkle Twinkle Farm Tales -->
+        <article>
+          <img
+            loading="lazy"
+            src="https://prod-apac-r2.popmart.com/uploads/J0yLi5ubZ1zzpbVL8S5Q0PDcDWcKEx1J/DP0xDwTx196xfes5-1786687226-list_pic.png"
+            alt="Twinkle Twinkle Farm Tales Series Vinyl Plush Pendant Blind Box">
+
+          <small>TWINKLE TWINKLE · VINYL PLUSH</small>
+          <h3>Farm Tales</h3>
+          <p>
+            Loket boneka bertema ladang. Pilih siri ini jika anda suka
+            koleksi yang boleh dibawa bersama pada beg harian.
+          </p>
+          <strong>RM95.80</strong>
+          <a href="https://www.popmart.com/my/products/twinkle-twinkle-farm-tales-series-vinyl-plush-pendant-blind-box/14a5d797-4669-488f-8140-abf92fbd91ff">
+            Lihat di POP MART ↗
+          </a>
+        </article>
+
+        <!-- Produk 3: Twinkle Twinkle Fresh-Baked Mini Cookies -->
+        <article>
+          <img
+            loading="lazy"
+            src="https://prod-eurasian-res.popmart.com/default/20250926_172350_392274____list_pic_____800x800.png"
+            alt="Twinkle Twinkle Fresh-Baked Mini Cookies Plush Pendant Blind Box">
+
+          <small>TWINKLE TWINKLE · PLUSH MINI</small>
+          <h3>Fresh-Baked Mini Cookies</h3>
+          <p>
+            Loket plush bertema biskut daripada siri Savor the Moment.
+            Pilihan hadiah kecil untuk peminat koleksi bertema makanan.
+          </p>
+          <strong>RM42.80</strong>
+          <a href="https://www.popmart.com/my/collections/twinkle-twinkle/b939ca9d-1621-4ab8-8a8a-29b0394c9a5b">
+            Lihat koleksi Twinkle Twinkle ↗
+          </a>
+        </article>
+
+        <!-- Produk 4: Hirono × Harry Potter -->
+        <article>
+          <img
+            loading="lazy"
+            src="https://prod-apac-r2.popmart.com/uploads/UH6tOYjWwz3DBFwcJJcm4culUs9jk6ht/N4T3GB1fZnZiEsTY-1790675897-set_main_pic.png"
+            alt="Sirius Black daripada siri Hirono × Harry Potter">
+
+          <small>HIRONO · FIGURIN</small>
+          <h3>Hirono × Harry Potter</h3>
+          <p>
+            Sirius Black ialah salah satu rekaan dalam koleksi
+            dunia sihir ini.
+          </p>
+          <strong>RM49.80</strong>
+          <a href="https://www.popmart.com/en-my/pop-now/box-set/hirono-harry-potter-series-figures/97f168fa-2b22-45ca-a110-00bf226c48e0">
+            Lihat di POP MART ↗
+          </a>
+        </article>
+
+        <!-- Produk 5: Hirono Between Places -->
+        <article>
+          <img
+            loading="lazy"
+            src="https://prod-apac-r2.popmart.com/uploads/tt5q4yyCG1TDOs17XfEIHgzTrcDv0QRB/BEAMkR12PjKbst-x-1795764241-set_main_pic.png"
+            alt="Loket plush Pearl daripada siri Hirono Between Places">
+
+          <small>HIRONO · LOKET PLUSH</small>
+          <h3>Between Places</h3>
+          <p>
+            Boneka Hirono untuk digantung pada beg. Gambar menunjukkan
+            rekaan Pearl.
+          </p>
+          <strong>RM70.80</strong>
+          <a href="https://www.popmart.com/en-my/pop-now/box-set/hirono-between-places-series-plush-doll-pendant/e98b0480-f435-4576-aadf-57dea69f6d95">
+            Lihat di POP MART ↗
+          </a>
+        </article>
+
+        <!-- Produk 6: Hirono The Other One -->
+        <article>
+          <img
+            loading="lazy"
+            src="https://prod-apac-r2.popmart.com/migration/asia/draw-spu-rules/images/e935562455566b9c-1721275549829_set_main_pic_.png"
+            alt="Figurin The Ghost daripada siri Hirono The Other One">
+
+          <small>HIRONO · FIGURIN</small>
+          <h3>The Other One</h3>
+          <p>
+            Kenali sisi misteri Hirono melalui The Ghost, salah satu
+            rekaan dalam siri ini.
+          </p>
+          <strong>RM49.80</strong>
+          <a href="https://www.popmart.com/en-my/pop-now/box-set/hirono-the-other-one-series/3f815e26-8384-4367-ada7-46b08a5dbd56">
+            Lihat di POP MART ↗
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="guide">
+      <h2>Blind box pertama anda?</h2>
+
+      <details open>
+        <summary>Apa yang ada dalam satu kotak?</summary>
+        <p>
+          Anda memilih siri, manakala rekaan di dalam kotak menjadi
+          kejutan. Gambar menunjukkan contoh daripada siri tersebut.
+        </p>
+      </details>
+
+      <details>
+        <summary>Yang mana sesuai untuk hadiah bawah RM50?</summary>
+        <p>
+          Untuk hiasan meja, pilih Hirono Shelter. Untuk seseorang yang
+          suka menghias beg, lihat loket Fresh-Baked Mini Cookies.
+        </p>
+      </details>
+
+      <details>
+        <summary>Bagaimana hendak membeli?</summary>
+        <p>
+          Ikuti pautan POP MART pada kad produk. Semak pilihan Single Box
+          atau Whole Set, stok dan kos penghantaran sebelum membayar
+          di kedai rasmi.
+        </p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <span>Rak Kecil · Katalog bebas</span>
+    <a href="#atas">Ke atas ↑</a>
+  </footer>
+</body>
+</html>
 ```
